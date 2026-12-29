@@ -84,6 +84,12 @@ This repository represents step 4 only.
 
 Since this is already the compiled output:
 
+No dependencies are required
+
+No build process is required
+
+No package.json is needed
+
 
 -------------------------------------------------
 
