@@ -1,4 +1,3 @@
-```hcl
 variable "ami_id" {
   description = "Ubuntu AMI ID for the DevOps EC2 instance"
   type        = string
@@ -16,4 +15,3 @@ variable "instance_name" {
   type        = string
   default     = "Trend-DevOps-server"
 }
-```
