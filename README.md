@@ -729,8 +729,6 @@ The following screenshots were captured during project implementation:
 14. Kubernetes monitoring metrics.
 15. AWS resource cleanup verification.
 
-Project screenshots and deployment evidence are included in the final project report.
-
 **19. Conclusion**
 
 This project successfully demonstrates the practical implementation of DevOps principles for deploying a React application in an AWS cloud environment.
