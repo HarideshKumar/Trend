@@ -727,7 +727,6 @@ The following screenshots were captured during project implementation:
 12. Prometheus targets page.
 13. Grafana dashboard.
 14. Kubernetes monitoring metrics.
-15. AWS resource cleanup verification.
 
 **19. Conclusion**
 
