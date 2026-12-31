@@ -387,8 +387,6 @@ docker push harideshkumar/trend-app:latest
 
 https://hub.docker.com/r/harideshkumar/trend-app
 
----
-
 **10. Kubernetes Deployment on Amazon EKS**
 
 Amazon EKS is used to deploy and manage the application containers using Kubernetes.
