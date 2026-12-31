@@ -7,3 +7,4 @@ resource "aws_instance" "devops_server" {
     Name = var.instance_name
   }
 }
+
