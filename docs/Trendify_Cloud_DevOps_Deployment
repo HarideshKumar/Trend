@@ -1,0 +1,15 @@
+**Trendify – Production-Ready Cloud Deployment and DevOps Automation**
+
+This folder contains the final GUVI DevOps Project 2 documentation.
+
+The report includes:
+- Project architecture and implementation details.
+- AWS infrastructure and Terraform configuration.
+- Docker containerization and Docker Hub.
+- Jenkins CI/CD pipeline and GitHub integration.
+- Amazon EKS and Kubernetes deployment.
+- Prometheus and Grafana monitoring.
+- Testing, validation and screenshots.
+
+**Project Repository:** 
+https://github.com/HarideshKumar/Trend
